@@ -1,0 +1,13 @@
+loaded_h_0(function(_){var window=this;
+_.v("ESrPQc");
+_.ggj=new _.ng(_.x3a);
+_.w();
+_.jgj=_.x("PsPAfd",[_.x3a,_.A3a]);
+_.v("PsPAfd");
+var mgj=function(a,b,c){b!==0&&(a.ka.has(b)?a.ka.get(b).push(c):a.ka.set(b,[c]))},ngj=class{constructor(a){this.ka=a}};var ogj=async function(a,{Wib:b,qh:c,productViewerMetadata:d,hD:e,Dqb:f=""}){var g=(0,_.ig)(),h=g();g=g(1);try{let k=_.z(a.ka,4)?g(await h(a.oa())):[],l={qh:c,Wib:b,jQe:_.Mj(a.ka,7),productViewerMetadata:d,gUe:k,hD:e,Dqb:f,Blb:a};g(await h(a.Kla.fCb(l)))}finally{h()}},pgj=class extends _.js{static Ra(){return{jsdata:{ZId:_.lgj},service:{Kla:_.ggj,g9a:_.hgj}}}constructor(a){super(a.Ma);this.oa=async()=>_.Ch(this.ka,_.sU,1).length?_.Ch(this.ka,_.sU,1,_.JH&&_.nj(_.JH)):Promise.all(Array.from(this.getRoot().el().querySelectorAll("[data-pv-entrypoint]"),
+b=>this.Lc(b,_.Po))).then(b=>b.map(c=>c.Pc()));this.Kla=a.service.Kla;this.g9a=a.service.g9a;this.ka=_.n(a.jsdata.ZId,_.CU,1);this.flags=a.jsdata.ZId.TQ();this.Kla.zFe(this.flags);this.wa=new ngj(this.oa);mgj(this.g9a,_.Mj(this.ka,7),this.wa);this.addOnDisposeCallback(()=>{var b=this.g9a,c=_.Mj(this.ka,7),d=this.wa;c!==0&&b.ka.has(c)&&(b=b.ka.get(c),d=b.indexOf(d,0),d>-1&&b.splice(d,1))})}async Aa(a){var b=(0,_.ig)(),c=b();b=b(1);try{let d=a.data?.hD||a.targetElement,e=a.data?.qh||_.Ze(this.Ha("B1641c").el()),
+f=a.data?.Dqb||"",g=this.Pc(a);if(!g)return!0;b(await c(ogj(this,{Wib:!1,qh:e,productViewerMetadata:g,hD:d,Dqb:f})))}finally{c()}}async Ba(a){var b=(0,_.ig)(),c=b();b=b(1);try{let d=a.data.iQe,e=a.data.query,f=_.Ze(this.getRoot().el()),g=null,h=b(await c(this.oa()));for(let k of h){let l=(new _.Rfj(e,k)).getKey();if(d.getKey()===l){g=k;break}}g&&b(await c(ogj(this,{Wib:!0,qh:f,hD:a.targetElement,productViewerMetadata:g})))}finally{c()}}Pc(a){if(a.data?.productViewerMetadata)return a.data.productViewerMetadata;
+var b=a.targetElement;a:switch(b.getData("pvgMetadataKey").Yp()){case 1:a=1;break a;case 2:a=2;break a;default:a=0}b=b.getData("pvgMetadataValue").ka();if(a!==0&&b)for(let d of _.Ch(this.ka,_.sU,1)){a:{switch(a){case 1:var c=_.uh(d,1);break a;case 2:c=_.uh(d,2);break a}c=void 0}if(c===b)return d}return null}};pgj.prototype.$wa$bCGqS=function(){return this.Ba};pgj.prototype.$wa$egvsmc=function(){return this.Aa};_.ls(_.jgj,pgj);
+_.w();
+});
+// Google Inc.
